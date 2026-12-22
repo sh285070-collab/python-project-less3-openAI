@@ -11,13 +11,12 @@
 
 1. יש לשכפל את המאגר:
    ```bash
-   git clone REPOSITORY_URL
+    git clone https://github.com/sh285070-collab/python-project-less3-openAI.git
    ```
 
 2. להיכנס לתיקיית הפרויקט:
    ```bash
-   cd PROJECT_FOLDER
-   ```
+    cd python-project-less3-openAI   ```
 
 3. להתקין את התלויות:
    ```bash
