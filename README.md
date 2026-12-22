@@ -16,7 +16,8 @@
 
 2. להיכנס לתיקיית הפרויקט:
    ```bash
-    cd python-project-less3-openAI   ```
+    cd python-project-less3-openAI
+      ```
 
 3. להתקין את התלויות:
    ```bash
