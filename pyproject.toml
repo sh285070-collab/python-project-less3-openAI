@@ -1,0 +1,24 @@
+[project]
+name = "python-less3-hw"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Shulamit", email = "sh285070@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi[standard]>=0.168.4",
+    "openai>=3.74.1",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "truststore>=0.10.5",
+]
+
+[project.scripts]
+python-less3-hw = "python_less3_hw:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
